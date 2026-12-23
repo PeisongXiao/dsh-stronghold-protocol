@@ -1,0 +1,56 @@
+{
+  "name": "dsh-stronghold-protocol",
+  "version": "1.2.1",
+  "type": "module",
+  "private": true,
+  "license": "GPL-3.0-or-later",
+  "exports": {
+    ".": "./host.js",
+    "./client": "./client.js",
+    "./icon": "./icon.svg",
+    "./locale/*.json": "./locale/*.json"
+  },
+  "files": [
+    "host.js",
+    "client.js",
+    "seat.js",
+    "service.js",
+    "match.js",
+    "journal.js",
+    "archive.js",
+    "adapter.js",
+    "game",
+    "pack",
+    "icon.svg",
+    "docs",
+    "locale",
+    "cordis.patch.yml",
+    "NOTICE.md",
+    "COPYING",
+    "third-party",
+    "scripts"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-conversation"
+      ]
+    }
+  },
+  "engines": {
+    "dsh": "^0.3.0-rc.2"
+  },
+  "description": "卫戍协议 · 规程同盟终极模拟 | Stronghold Protocol for DSH Web",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/PeisongXiao/dsh-stronghold-protocol.git"
+  },
+  "scripts": {
+    "test": "node scripts/smoke.mjs"
+  }
+}
